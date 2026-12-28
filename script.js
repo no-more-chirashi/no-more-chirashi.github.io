@@ -2,13 +2,14 @@ const translations = {
   ja: {
     skip: "本文へ移動",
     heroEyebrow: "豊島区・住民参加型の取り組み",
-    heroTitle: "チラシを減らす、<br>小さな一歩。",
+    heroTitle:
+      '<span class="hero__line">チラシを減らす、</span><br><span class="hero__line">小さな一歩。</span>',
     heroLead: "ポストに貼るだけで、不要なチラシを減らせるかもしれません。",
     heroButton: "試行を見てみる",
     contactLink: "お問い合わせ",
     stickerText: "無断投函お断り",
     heroNote: "迷惑をかけない、シンプルなステッカー。",
-    aboutTitle: "No More Chirashiとは",
+    aboutTitle: '<span class="brand-name">No More Chirashi</span>とは',
     aboutLead: "住民が不要なチラシを減らすための、小さな地域の取り組みです。",
     aboutBody:
       "まずはステッカーをポストに届けます。貼るかどうかは、各ご家庭が決めます。その判断を、配布する人にも見える形にすることが目的です。",
@@ -47,7 +48,8 @@ const translations = {
   en: {
     skip: "Skip to main content",
     heroEyebrow: "A community initiative in Toshima-ku",
-    heroTitle: "A small step<br>toward less chirashi.",
+    heroTitle:
+      '<span class="hero__line">A small step</span><br><span class="hero__line">toward less chirashi.</span>',
     heroLead: "A simple sticker may help reduce unwanted flyers in your mailbox.",
     heroButton: "Explore the pilot",
     contactLink: "Contact",
